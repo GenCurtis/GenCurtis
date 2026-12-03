@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 244" width="1200" height="244" role="img">
-  <title>1,114 GitHub Contributions in the Last Year — Yu-Chao (Curtis) Wang</title>
-  <desc>53-week GitHub contribution calendar across public and private research repositories (1,114 contributions, 120 active days, 13-day longest streak).</desc>
+  <title>1,117 GitHub Contributions in the Last Year — Yu-Chao (Curtis) Wang</title>
+  <desc>53-week GitHub contribution calendar across public and private research repositories (1,117 contributions, 120 active days, 13-day longest streak).</desc>
   <defs>
     <clipPath id="contribClip">
       <rect x="0" y="0" width="1200" height="244" rx="20" />
@@ -22,7 +22,7 @@
     <rect width="1200" height="244" fill="url(#ycContribLattice)" />
     <rect x="1" y="1" width="1198" height="242" rx="19" fill="none" stroke="#2F2D3D" stroke-width="1.6" />
 
-    <text x="72" y="38" class="disp" font-size="24" font-weight="700" fill="#F8FAFC">1,114 Contributions in the Last Year</text>
+    <text x="72" y="38" class="disp" font-size="24" font-weight="700" fill="#F8FAFC">1,117 Contributions in the Last Year</text>
     <text x="1128" y="37" text-anchor="end" class="mono" font-size="19" fill="#9492A6">120 Active Days · 13d Streak · Peak 69/d</text>
 
     <rect x="72" y="58" width="16" height="16" rx="3.8" fill="#1E1C2A" />
