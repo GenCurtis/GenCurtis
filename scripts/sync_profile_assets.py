@@ -4,7 +4,7 @@
 sync_profile_assets.py — Self-contained generator for `GenCurtis/GenCurtis` dark/light SVGs.
 
 Can run:
-1. Offline from a cached GraphQL snapshot (`--calendar-json ...`) + local avatar (`--avatar portrait|github`);
+1. Offline from a cached GraphQL snapshot (`--calendar-json ...`) + local silk-triangle avatar (`assets/avatar-github.jpg`);
 2. Online inside GitHub Actions using `GH_TOKEN` (`read:user` PAT includes anonymized private repo contributions!).
 """
 from __future__ import annotations
@@ -151,10 +151,13 @@ def render_banner_svg(theme: str, avatar_uri: str) -> str:
     .disp {{ font-family: {DISPLAY}; }}
     .sans {{ font-family: {SANS}; }}
     .mono {{ font-family: {MONO}; }}
-    @keyframes prismBreath {{ 0%, 100% {{ stroke-opacity: 0.42; }} 50% {{ stroke-opacity: 0.95; }} }}
-    @keyframes facetShimmer {{ 0%, 100% {{ fill-opacity: 0.08; }} 50% {{ fill-opacity: 0.17; }} }}
-    .prism-edge {{ animation: prismBreath 5s ease-in-out infinite; }}
-    .prism-facet {{ animation: facetShimmer 5s ease-in-out infinite; }}
+    @keyframes prismBreath {{ 0%, 100% {{ stroke-opacity: 0.42; }} 45% {{ stroke-opacity: 0.95; }} }}
+    @keyframes facetShimmer {{ 0%, 100% {{ fill-opacity: 0.08; }} 45% {{ fill-opacity: 0.19; }} }}
+    .prism-edge {{ animation: prismBreath 3.6s ease-in-out infinite; }}
+    .prism-facet {{ animation: facetShimmer 3.6s ease-in-out infinite; }}
+    @media (prefers-reduced-motion: reduce) {{
+      .prism-edge, .prism-facet {{ animation: none; }}
+    }}
   </style>
 
   <g clip-path="url(#bannerClip)">
@@ -204,39 +207,40 @@ def render_banner_svg(theme: str, avatar_uri: str) -> str:
       <circle cx="968" cy="150" r="2.5" fill="{p['slate_blue']}" />
       <circle cx="1028" cy="124" r="2.4" fill="{p['slate_blue']}" />
 
-      <circle cx="784" cy="138" r="9" fill="{p['accent']}" fill-opacity="0.28">
+      <circle cx="784" cy="138" r="9" fill="{p['accent']}" fill-opacity="0.28" opacity="0">
         <animate attributeName="cx" values="784;926;926" keyTimes="0;0.34;1" dur="3.6s" repeatCount="indefinite" />
         <animate attributeName="cy" values="138;82;82" keyTimes="0;0.34;1" dur="3.6s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.33;0.36;1" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.02;0.10;0.32;0.35;1" dur="3.6s" repeatCount="indefinite" />
       </circle>
-      <circle cx="784" cy="138" r="4.0" fill="{core_ray}">
+      <circle cx="784" cy="138" r="4.0" fill="{core_ray}" opacity="0">
         <animate attributeName="cx" values="784;926;926" keyTimes="0;0.34;1" dur="3.6s" repeatCount="indefinite" />
         <animate attributeName="cy" values="138;82;82" keyTimes="0;0.34;1" dur="3.6s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.33;0.36;1" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.02;0.10;0.32;0.35;1" dur="3.6s" repeatCount="indefinite" />
       </circle>
-      <circle cx="926" cy="82" r="3" fill="none" stroke="{core_ray}" stroke-width="1.8">
-        <animate attributeName="r" values="2;2;9;12" keyTimes="0;0.32;0.41;1" dur="3.6s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;0.9;0" keyTimes="0;0.32;0.35;0.44" dur="3.6s" repeatCount="indefinite" />
+      <circle cx="926" cy="82" r="2.5" fill="none" stroke="{core_ray}" stroke-width="2.0" opacity="0">
+        <animate attributeName="r" values="2.5;2.5;14.5;14.5" keyTimes="0;0.33;0.72;1" keySplines="0 0 1 1;0.16 1 0.3 1;0 0 1 1" calcMode="spline" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;0.88;0.32;0;0" keyTimes="0;0.33;0.36;0.52;0.72;1" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="stroke-width" values="2.0;2.0;0.55;0.55" keyTimes="0;0.33;0.72;1" dur="3.6s" repeatCount="indefinite" />
       </circle>
-      <circle cx="926" cy="82" r="3.2" fill="{p['sage']}">
+      <circle cx="926" cy="82" r="3.2" fill="{p['sage']}" opacity="0">
         <animate attributeName="cx" values="926;926;995;1158;1158" keyTimes="0;0.34;0.56;0.94;1" dur="3.6s" repeatCount="indefinite" />
         <animate attributeName="cy" values="82;82;84;92;92" keyTimes="0;0.34;0.56;0.94;1" dur="3.6s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;0.95;0.95;0;0" keyTimes="0;0.33;0.35;0.86;0.95;1" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;0.95;0.95;0;0" keyTimes="0;0.33;0.36;0.80;0.94;1" dur="3.6s" repeatCount="indefinite" />
       </circle>
-      <circle cx="926" cy="82" r="3.4" fill="{p['slate_blue']}">
+      <circle cx="926" cy="82" r="3.4" fill="{p['slate_blue']}" opacity="0">
         <animate attributeName="cx" values="926;926;999;1162;1162" keyTimes="0;0.34;0.56;0.94;1" dur="3.6s" repeatCount="indefinite" />
         <animate attributeName="cy" values="82;82;92;122;122" keyTimes="0;0.34;0.56;0.94;1" dur="3.6s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;0.95;0.95;0;0" keyTimes="0;0.33;0.35;0.86;0.95;1" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;0.95;0.95;0;0" keyTimes="0;0.33;0.36;0.80;0.94;1" dur="3.6s" repeatCount="indefinite" />
       </circle>
-      <circle cx="926" cy="82" r="8.5" fill="{p['accent']}" fill-opacity="0.30">
+      <circle cx="926" cy="82" r="8.5" fill="{p['accent']}" fill-opacity="0.30" opacity="0">
         <animate attributeName="cx" values="926;926;1003;1152;1152" keyTimes="0;0.34;0.56;0.94;1" dur="3.6s" repeatCount="indefinite" />
         <animate attributeName="cy" values="82;82;100;154;154" keyTimes="0;0.34;0.56;0.94;1" dur="3.6s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.35;0.86;0.95;1" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.36;0.80;0.94;1" dur="3.6s" repeatCount="indefinite" />
       </circle>
-      <circle cx="926" cy="82" r="3.9" fill="{p['accent']}">
+      <circle cx="926" cy="82" r="3.9" fill="{p['accent']}" opacity="0">
         <animate attributeName="cx" values="926;926;1003;1152;1152" keyTimes="0;0.34;0.56;0.94;1" dur="3.6s" repeatCount="indefinite" />
         <animate attributeName="cy" values="82;82;100;154;154" keyTimes="0;0.34;0.56;0.94;1" dur="3.6s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.35;0.86;0.95;1" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.36;0.80;0.94;1" dur="3.6s" repeatCount="indefinite" />
       </circle>
     </g>
   </g>
@@ -366,20 +370,59 @@ def verify_square_heatmap_svg(svg_file: Path) -> int:
     return square_cells
 
 
+def verify_smil_animations_svg(svg_file: Path) -> int:
+    root = ET.fromstring(svg_file.read_text(encoding="utf-8"))
+    anim_count = 0
+    for el in root.iter():
+        tag = el.tag.rsplit("}", 1)[-1].lower()
+        if tag in {"animate", "animatetransform"}:
+            anim_count += 1
+            if "keyTimes" in el.attrib:
+                kts = [float(t.strip()) for t in el.attrib["keyTimes"].split(";") if t.strip()]
+                vals = [v.strip() for v in el.attrib.get("values", "").split(";")] if "values" in el.attrib else None
+                if vals is not None and vals and vals[-1] == "":
+                    vals = vals[:-1]
+                calc_mode = (el.attrib.get("calcMode") or "linear").strip().lower()
+                if vals is not None and len(kts) != len(vals):
+                    raise RuntimeError(f"{svg_file.name}: keyTimes ({len(kts)}) != values ({len(vals)})")
+                if any(t < 0.0 or t > 1.0 for t in kts) or any(kts[i] > kts[i + 1] for i in range(len(kts) - 1)):
+                    raise RuntimeError(f"{svg_file.name}: Non-monotonic keyTimes={el.attrib['keyTimes']}")
+                if calc_mode in {"linear", "spline"} and (abs(kts[0]) > 1e-6 or abs(kts[-1] - 1.0) > 1e-6):
+                    raise RuntimeError(f"{svg_file.name}: Invalid SMIL keyTimes={el.attrib['keyTimes']} (must span 0..1)")
+                if calc_mode == "spline":
+                    splines = [s.strip() for s in (el.attrib.get("keySplines") or "").split(";") if s.strip()]
+                    if len(splines) != len(kts) - 1:
+                        raise RuntimeError(f"{svg_file.name}: Expected {len(kts) - 1} keySplines, got {len(splines)}")
+    return anim_count
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--login", default="GenCurtis")
-    ap.add_argument("--avatar", choices=("portrait", "github"), default="github")
     ap.add_argument("--calendar-json", type=Path, default=None)
     ap.add_argument("--contributions-only", action="store_true")
+    ap.add_argument("--verify-only", action="store_true")
     args = ap.parse_args()
+
+    if args.verify_only:
+        for theme in ("dark", "light"):
+            h_svg = ASSETS_DIR / f"header-{theme}.svg"
+            c_svg = ASSETS_DIR / f"contributions-{theme}.svg"
+            n_anim = verify_smil_animations_svg(h_svg)
+            n_sq = verify_square_heatmap_svg(c_svg)
+            print(f"[VERIFY] {theme}: {h_svg.name} ({n_anim} valid SMIL animations), {c_svg.name} ({n_sq} 16x16 square cells)")
+        return
 
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     if not args.contributions_only:
-        avatar_file = ASSETS_DIR / ("avatar-portrait.jpg" if args.avatar == "portrait" else "avatar-github.jpg")
+        avatar_file = ASSETS_DIR / "avatar-github.jpg"
+        if not avatar_file.is_file():
+            raise FileNotFoundError(f"Missing brand emblem image: {avatar_file}")
         avatar_uri = encode_data_uri(avatar_file)
         for theme in ("dark", "light"):
-            (ASSETS_DIR / f"header-{theme}.svg").write_text(render_banner_svg(theme, avatar_uri), encoding="utf-8")
+            out_banner = ASSETS_DIR / f"header-{theme}.svg"
+            out_banner.write_text(render_banner_svg(theme, avatar_uri), encoding="utf-8", newline="\n")
+            verify_smil_animations_svg(out_banner)
 
     cal: Optional[Dict[str, Any]] = None
     if args.calendar_json and args.calendar_json.is_file():
@@ -400,7 +443,7 @@ def main() -> None:
             )
         for theme in ("dark", "light"):
             out_svg = ASSETS_DIR / f"contributions-{theme}.svg"
-            out_svg.write_text(render_contributions_svg(cal, theme), encoding="utf-8")
+            out_svg.write_text(render_contributions_svg(cal, theme), encoding="utf-8", newline="\n")
             cells_checked = verify_square_heatmap_svg(out_svg)
 
         now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -413,6 +456,7 @@ def main() -> None:
                 f"- **Total Contributions (53w)**: `{new_total:,}` (previous snapshot: `{prev_total:,}`)\n"
                 f"- **Grid Geometry**: `{cells_checked}` cells verified at `16×16` (`1:1` square, `4px` isotropic gap)\n",
                 encoding="utf-8",
+                newline="\n",
             )
 
 
