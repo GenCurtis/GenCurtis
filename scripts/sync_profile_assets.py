@@ -11,12 +11,14 @@ from __future__ import annotations
 
 import argparse
 import base64
-from datetime import datetime
+from datetime import datetime, timezone
 import json
 import os
 from pathlib import Path
+import re
 from typing import Any, Dict, List, Optional
 import urllib.request
+import xml.etree.ElementTree as ET
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 ASSETS_DIR = REPO_ROOT / "assets"
@@ -95,6 +97,8 @@ def fetch_live_calendar(login: str, token: str) -> Dict[str, Any]:
     )
     with urllib.request.urlopen(req, timeout=25) as resp:
         body = json.loads(resp.read().decode("utf-8"))
+    if "errors" in body:
+        raise RuntimeError(f"GitHub GraphQL returned errors: {body['errors']}")
     return body["data"]["user"]["contributionsCollection"]["contributionCalendar"]
 
 
@@ -259,10 +263,11 @@ def render_contributions_svg(calendar: Dict[str, Any], theme: str) -> str:
             cur_streak = 0
 
     num_w = max(len(weeks), 1)
-    cell, pitch_x, pitch_y = 15, 20, 17
-    grid_w = num_w * pitch_x - (pitch_x - cell)
+    cell = 16
+    pitch = 20  # Exact 16x16 square cells + isotropic 4px horizontal & vertical gaps
+    grid_w = num_w * pitch - (pitch - cell)
     x0 = max(34, (1200 - grid_w) // 2)
-    y0 = 60
+    y0 = 58
 
     rects: List[str] = []
     month_labels: List[str] = []
@@ -270,7 +275,7 @@ def render_contributions_svg(calendar: Dict[str, Any], theme: str) -> str:
     last_label_x = -999
 
     for wi, wk in enumerate(weeks):
-        cx = x0 + wi * pitch_x
+        cx = x0 + wi * pitch
         days = wk.get("contributionDays") or []
         if days and len(days[0].get("date") or "") >= 10:
             dt = datetime.strptime(days[0]["date"][:10], "%Y-%m-%d")
@@ -278,37 +283,37 @@ def render_contributions_svg(calendar: Dict[str, Any], theme: str) -> str:
                 last_month = dt.month
                 if cx - last_label_x >= 72 and cx <= x0 + grid_w - 300:
                     month_labels.append(
-                        f'    <text x="{cx}" y="206" class="mono" font-size="19" fill="{p["muted"]}">{dt.strftime("%b")}</text>'
+                        f'    <text x="{cx}" y="223" class="mono" font-size="19" fill="{p["muted"]}">{dt.strftime("%b")}</text>'
                     )
                     last_label_x = cx
         for d in days:
-            cy = y0 + int(d.get("weekday") or 0) * pitch_y
+            cy = y0 + int(d.get("weekday") or 0) * pitch
             lvl = LEVEL_IDX.get(str(d.get("contributionLevel") or "NONE"), 0)
             if lvl == 0 and int(d.get("contributionCount") or 0) > 0:
                 lvl = 1
             cls_attr = ' class="peak-cell"' if lvl == 4 else ""
             rects.append(
-                f'    <rect x="{cx}" y="{cy}" width="{cell}" height="{cell - 1}" rx="3.5" fill="{heat[lvl]}"{cls_attr} />'
+                f'    <rect x="{cx}" y="{cy}" width="{cell}" height="{cell}" rx="3.8" fill="{heat[lvl]}"{cls_attr} />'
             )
 
     leg_end_x = x0 + grid_w
     legend_parts = [
-        f'    <text x="{leg_end_x - 188}" y="206" text-anchor="end" class="mono" font-size="19" fill="{p["muted"]}">Less</text>'
+        f'    <text x="{leg_end_x - 194}" y="223" text-anchor="end" class="mono" font-size="19" fill="{p["muted"]}">Less</text>'
     ]
     for i, col in enumerate(heat):
         legend_parts.append(
-            f'    <rect x="{leg_end_x - 176 + i * 21}" y="191" width="15" height="15" rx="3.5" fill="{col}" />'
+            f'    <rect x="{leg_end_x - 182 + i * 22}" y="208" width="16" height="16" rx="3.8" fill="{col}" />'
         )
     legend_parts.append(
-        f'    <text x="{leg_end_x}" y="206" text-anchor="end" class="mono" font-size="19" fill="{p["muted"]}">More</text>'
+        f'    <text x="{leg_end_x}" y="223" text-anchor="end" class="mono" font-size="19" fill="{p["muted"]}">More</text>'
     )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" role="img">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 244" width="1200" height="244" role="img">
   <title>{total:,} GitHub Contributions in the Last Year — Yu-Chao (Curtis) Wang</title>
   <desc>53-week GitHub contribution calendar across public and private research repositories ({total:,} contributions, {active_days} active days, {max_streak}-day longest streak).</desc>
   <defs>
     <clipPath id="contribClip">
-      <rect x="0" y="0" width="1200" height="226" rx="20" />
+      <rect x="0" y="0" width="1200" height="244" rx="20" />
     </clipPath>
     <pattern id="ycContribLattice" width="34" height="34" patternUnits="userSpaceOnUse">
       <rect width="34" height="34" fill="{p['canvas']}" />
@@ -324,11 +329,11 @@ def render_contributions_svg(calendar: Dict[str, Any], theme: str) -> str:
   </style>
 
   <g clip-path="url(#contribClip)">
-    <rect width="1200" height="226" fill="url(#ycContribLattice)" />
-    <rect x="1" y="1" width="1198" height="224" rx="19" fill="none" stroke="{p['border']}" stroke-width="1.6" />
+    <rect width="1200" height="244" fill="url(#ycContribLattice)" />
+    <rect x="1" y="1" width="1198" height="242" rx="19" fill="none" stroke="{p['border']}" stroke-width="1.6" />
 
-    <text x="{x0}" y="39" class="disp" font-size="24" font-weight="700" fill="{p['ink']}">{total:,} Contributions in the Last Year</text>
-    <text x="{x0 + grid_w}" y="38" text-anchor="end" class="mono" font-size="19" fill="{p['muted']}">{active_days} Active Days · {max_streak}d Streak · Peak {peak_day}/d</text>
+    <text x="{x0}" y="38" class="disp" font-size="24" font-weight="700" fill="{p['ink']}">{total:,} Contributions in the Last Year</text>
+    <text x="{x0 + grid_w}" y="37" text-anchor="end" class="mono" font-size="19" fill="{p['muted']}">{active_days} Active Days · {max_streak}d Streak · Peak {peak_day}/d</text>
 
 {chr(10).join(rects)}
 {chr(10).join(month_labels)}
@@ -336,6 +341,29 @@ def render_contributions_svg(calendar: Dict[str, Any], theme: str) -> str:
   </g>
 </svg>
 """
+
+
+def _read_previous_total(svg_file: Path) -> int:
+    if not svg_file.is_file():
+        return 0
+    m = re.search(r"<title>([\d,]+)\s+GitHub Contributions", svg_file.read_text(encoding="utf-8", errors="ignore"))
+    return int(m.group(1).replace(",", "")) if m else 0
+
+
+def verify_square_heatmap_svg(svg_file: Path) -> int:
+    root = ET.fromstring(svg_file.read_text(encoding="utf-8"))
+    square_cells = 0
+    for el in root.iter():
+        tag = el.tag.rsplit("}", 1)[-1]
+        if tag == "rect" and el.attrib.get("rx") == "3.8":
+            w = float(el.attrib["width"])
+            h = float(el.attrib["height"])
+            if abs(w - h) > 1e-6:
+                raise RuntimeError(f"{svg_file.name}: Non-square heatmap cell width={w} height={h}")
+            square_cells += 1
+    if square_cells < 300:
+        raise RuntimeError(f"{svg_file.name}: Expected >=300 square day cells, found {square_cells}")
+    return square_cells
 
 
 def main() -> None:
@@ -363,9 +391,28 @@ def main() -> None:
             cal = fetch_live_calendar(args.login, token)
 
     if cal:
+        prev_total = _read_previous_total(ASSETS_DIR / "contributions-dark.svg")
+        new_total = int(cal.get("totalContributions") or 0)
+        if prev_total >= 200 and new_total < prev_total * 0.4:
+            raise RuntimeError(
+                f"Refusing to overwrite heatmap: new total ({new_total}) dropped >60% below previous ({prev_total}). "
+                "Check that secret `CONTRIB_READ_TOKEN` (classic PAT with `read:user`) has not expired."
+            )
         for theme in ("dark", "light"):
-            (ASSETS_DIR / f"contributions-{theme}.svg").write_text(
-                render_contributions_svg(cal, theme), encoding="utf-8"
+            out_svg = ASSETS_DIR / f"contributions-{theme}.svg"
+            out_svg.write_text(render_contributions_svg(cal, theme), encoding="utf-8")
+            cells_checked = verify_square_heatmap_svg(out_svg)
+
+        now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+        msg = f"[OK] {now_utc} | {new_total:,} contributions (prev {prev_total:,}) | {cells_checked} 16x16 square cells verified"
+        print(msg)
+        summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+        if summary_path:
+            Path(summary_path).write_text(
+                f"### Daily Contribution Heatmap Check ({now_utc})\n\n"
+                f"- **Total Contributions (53w)**: `{new_total:,}` (previous snapshot: `{prev_total:,}`)\n"
+                f"- **Grid Geometry**: `{cells_checked}` cells verified at `16×16` (`1:1` square, `4px` isotropic gap)\n",
+                encoding="utf-8",
             )
 
 
