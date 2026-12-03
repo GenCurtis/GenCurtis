@@ -27,10 +27,12 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Query GraphQL calendar & verify 1:1 square heatmap SVGs
+      - name: Query GraphQL calendar & verify 1:1 square heatmap + SMIL SVGs
         env:
           GH_TOKEN: ${{ secrets.CONTRIB_READ_TOKEN || github.token }}
-        run: python scripts/sync_profile_assets.py --login GenCurtis --contributions-only
+        run: |
+          python scripts/sync_profile_assets.py --login GenCurtis --contributions-only
+          python scripts/sync_profile_assets.py --verify-only
 
       - name: Commit & push only when contribution data or SVG geometry changed
         run: |
