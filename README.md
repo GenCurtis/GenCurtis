@@ -42,3 +42,9 @@ I am a Ph.D. student in Technology at [Purdue Polytechnic Institute](https://pol
 </td>
 </tr>
 </table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg">
+  <img alt="53-week GitHub contribution history across public and private research repositories" src="./assets/contributions-light.svg" width="100%">
+</picture>

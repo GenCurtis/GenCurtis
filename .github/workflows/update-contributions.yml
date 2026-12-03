@@ -1,0 +1,30 @@
+name: Update Contribution Heatmap SVGs
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-heatmap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Render dark & light periwinkle-violet contribution SVGs
+        env:
+          # Optional: add a classic/fine-grained `read:user` secret named `CONTRIB_READ_TOKEN`
+          # so restricted (private-repo) contribution counts are always included alongside public commits.
+          GH_TOKEN: ${{ secrets.CONTRIB_READ_TOKEN || github.token }}
+        run: python scripts/sync_profile_assets.py --login GenCurtis --contributions-only
+      - name: Commit updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contributions-dark.svg assets/contributions-light.svg
+          git diff --staged --quiet || git commit -m "chore(assets): refresh 53-week contribution heatmap" && git push
