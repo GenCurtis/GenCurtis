@@ -394,6 +394,7 @@
     <rect x="1112" y="98" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="1112" y="118" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="1112" y="138" width="16" height="16" rx="3.8" fill="#1E1C2A" />
+    <rect x="1112" y="158" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <text x="72" y="223" class="mono" font-size="19" fill="#9492A6">Dec</text>
     <text x="152" y="223" class="mono" font-size="19" fill="#9492A6">Jan</text>
     <text x="232" y="223" class="mono" font-size="19" fill="#9492A6">Feb</text>
