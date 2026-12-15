@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 244" width="1200" height="244" role="img">
-  <title>1,309 GitHub Contributions in the Last Year — Yu-Chao (Curtis) Wang</title>
-  <desc>53-week GitHub contribution calendar across public and private research repositories (1,309 contributions, 140 active days, 25-day longest streak).</desc>
+  <title>1,319 GitHub Contributions in the Last Year — Yu-Chao (Curtis) Wang</title>
+  <desc>53-week GitHub contribution calendar across public and private research repositories (1,319 contributions, 140 active days, 25-day longest streak).</desc>
   <defs>
     <clipPath id="contribClip">
       <rect x="0" y="0" width="1200" height="244" rx="20" />
@@ -22,7 +22,7 @@
     <rect width="1200" height="244" fill="url(#ycContribLattice)" />
     <rect x="1" y="1" width="1198" height="242" rx="19" fill="none" stroke="#2F2D3D" stroke-width="1.6" />
 
-    <text x="72" y="38" class="disp" font-size="24" font-weight="700" fill="#F8FAFC">1,309 Contributions in the Last Year</text>
+    <text x="72" y="38" class="disp" font-size="24" font-weight="700" fill="#F8FAFC">1,319 Contributions in the Last Year</text>
     <text x="1128" y="37" text-anchor="end" class="mono" font-size="19" fill="#9492A6">140 Active Days · 25d Streak · Peak 69/d</text>
 
     <rect x="72" y="58" width="16" height="16" rx="3.8" fill="#1E1C2A" />
@@ -132,10 +132,10 @@
     <rect x="352" y="178" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="372" y="58" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="372" y="78" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="372" y="98" width="16" height="16" rx="3.8" fill="#8175DC" />
-    <rect x="372" y="118" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="372" y="138" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="372" y="158" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="372" y="98" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
+    <rect x="372" y="118" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
+    <rect x="372" y="138" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="372" y="158" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="372" y="178" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="392" y="58" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="392" y="78" width="16" height="16" rx="3.8" fill="#1E1C2A" />
@@ -155,10 +155,10 @@
     <rect x="432" y="78" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="432" y="98" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="432" y="118" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="432" y="138" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="432" y="138" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="432" y="158" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="432" y="178" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="452" y="58" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="432" y="178" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="452" y="58" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="452" y="78" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="452" y="98" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="452" y="118" width="16" height="16" rx="3.8" fill="#383066" />
@@ -205,11 +205,11 @@
     <rect x="572" y="98" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="572" y="118" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="572" y="138" width="16" height="16" rx="3.8" fill="#1E1C2A" />
-    <rect x="572" y="158" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="572" y="158" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="572" y="178" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="592" y="58" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="592" y="78" width="16" height="16" rx="3.8" fill="#1E1C2A" />
-    <rect x="592" y="98" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="592" y="98" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="592" y="118" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="592" y="138" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="592" y="158" width="16" height="16" rx="3.8" fill="#1E1C2A" />
@@ -276,19 +276,19 @@
     <rect x="772" y="118" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="772" y="138" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="772" y="158" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="772" y="178" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="772" y="178" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="792" y="58" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="792" y="78" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="792" y="98" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="792" y="118" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="792" y="118" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="792" y="138" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="792" y="158" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="792" y="178" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="812" y="58" width="16" height="16" rx="3.8" fill="#8175DC" />
-    <rect x="812" y="78" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="812" y="98" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="812" y="118" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="812" y="138" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="812" y="58" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
+    <rect x="812" y="78" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="812" y="98" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="812" y="118" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="812" y="138" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="812" y="158" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="812" y="178" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="832" y="58" width="16" height="16" rx="3.8" fill="#383066" />
@@ -299,20 +299,20 @@
     <rect x="832" y="158" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="832" y="178" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="852" y="58" width="16" height="16" rx="3.8" fill="#1E1C2A" />
-    <rect x="852" y="78" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="852" y="98" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="852" y="118" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="852" y="138" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="852" y="158" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="852" y="78" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="852" y="98" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
+    <rect x="852" y="118" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="852" y="138" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="852" y="158" width="16" height="16" rx="3.8" fill="#8175DC" />
     <rect x="852" y="178" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="872" y="58" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="872" y="78" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="872" y="98" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="872" y="58" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="872" y="78" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="872" y="98" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="872" y="118" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="872" y="138" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="872" y="158" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="872" y="178" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="892" y="58" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="872" y="138" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
+    <rect x="872" y="158" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="872" y="178" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="892" y="58" width="16" height="16" rx="3.8" fill="#8175DC" />
     <rect x="892" y="78" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="892" y="98" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="892" y="118" width="16" height="16" rx="3.8" fill="#1E1C2A" />
@@ -320,8 +320,8 @@
     <rect x="892" y="158" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="892" y="178" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="912" y="58" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="912" y="78" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="912" y="98" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="912" y="78" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="912" y="98" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="912" y="118" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="912" y="138" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="912" y="158" width="16" height="16" rx="3.8" fill="#383066" />
@@ -347,40 +347,40 @@
     <rect x="972" y="138" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="972" y="158" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="972" y="178" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="992" y="58" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="992" y="58" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="992" y="78" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="992" y="98" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="992" y="118" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="992" y="118" width="16" height="16" rx="3.8" fill="#8175DC" />
     <rect x="992" y="138" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="992" y="158" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="992" y="178" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="1012" y="58" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="992" y="158" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="992" y="178" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="1012" y="58" width="16" height="16" rx="3.8" fill="#8175DC" />
     <rect x="1012" y="78" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="1012" y="98" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="1012" y="118" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="1012" y="118" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="1012" y="138" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="1012" y="158" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="1012" y="178" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="1032" y="58" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="1032" y="78" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="1032" y="98" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="1032" y="58" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="1032" y="78" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="1032" y="98" width="16" height="16" rx="3.8" fill="#8175DC" />
     <rect x="1032" y="118" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="1032" y="138" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="1032" y="138" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="1032" y="158" width="16" height="16" rx="3.8" fill="#1E1C2A" />
-    <rect x="1032" y="178" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="1052" y="58" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="1052" y="78" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="1052" y="98" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="1052" y="118" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="1032" y="178" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="1052" y="58" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="1052" y="78" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="1052" y="98" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="1052" y="118" width="16" height="16" rx="3.8" fill="#8175DC" />
     <rect x="1052" y="138" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="1052" y="158" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
     <rect x="1052" y="178" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
-    <rect x="1072" y="58" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="1072" y="58" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
     <rect x="1072" y="78" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="1072" y="98" width="16" height="16" rx="3.8" fill="#383066" />
-    <rect x="1072" y="118" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="1072" y="138" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="1072" y="158" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="1072" y="98" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="1072" y="118" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="1072" y="138" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
+    <rect x="1072" y="158" width="16" height="16" rx="3.8" fill="#8175DC" />
     <rect x="1072" y="178" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="1092" y="58" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="1092" y="78" width="16" height="16" rx="3.8" fill="#383066" />
@@ -389,7 +389,8 @@
     <rect x="1092" y="138" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="1092" y="158" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="1092" y="178" width="16" height="16" rx="3.8" fill="#1E1C2A" />
-    <rect x="1112" y="58" width="16" height="16" rx="3.8" fill="#383066" />
+    <rect x="1112" y="58" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="1112" y="78" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <text x="72" y="223" class="mono" font-size="19" fill="#9492A6">Dec</text>
     <text x="212" y="223" class="mono" font-size="19" fill="#9492A6">Feb</text>
     <text x="292" y="223" class="mono" font-size="19" fill="#9492A6">Mar</text>
