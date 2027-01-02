@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 244" width="1200" height="244" role="img">
-  <title>1,572 GitHub Contributions in the Last Year — Yu-Chao (Curtis) Wang</title>
-  <desc>53-week GitHub contribution calendar across public and private research repositories (1,572 contributions, 156 active days, 25-day longest streak).</desc>
+  <title>1,587 GitHub Contributions in the Last Year — Yu-Chao (Curtis) Wang</title>
+  <desc>53-week GitHub contribution calendar across public and private research repositories (1,587 contributions, 156 active days, 25-day longest streak).</desc>
   <defs>
     <clipPath id="contribClip">
       <rect x="0" y="0" width="1200" height="244" rx="20" />
@@ -22,7 +22,7 @@
     <rect width="1200" height="244" fill="url(#ycContribLattice)" />
     <rect x="1" y="1" width="1198" height="242" rx="19" fill="none" stroke="#2F2D3D" stroke-width="1.6" />
 
-    <text x="72" y="38" class="disp" font-size="24" font-weight="700" fill="#F8FAFC">1,572 Contributions in the Last Year</text>
+    <text x="72" y="38" class="disp" font-size="24" font-weight="700" fill="#F8FAFC">1,587 Contributions in the Last Year</text>
     <text x="1128" y="37" text-anchor="end" class="mono" font-size="19" fill="#9492A6">156 Active Days · 25d Streak · Peak 69/d</text>
 
     <rect x="72" y="58" width="16" height="16" rx="3.8" fill="#1E1C2A" />
@@ -119,7 +119,7 @@
     <rect x="332" y="58" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <rect x="332" y="78" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="332" y="98" width="16" height="16" rx="3.8" fill="#8175DC" />
-    <rect x="332" y="118" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="332" y="118" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="332" y="138" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="332" y="158" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="332" y="178" width="16" height="16" rx="3.8" fill="#383066" />
@@ -273,7 +273,7 @@
     <rect x="772" y="58" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
     <rect x="772" y="78" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="772" y="98" width="16" height="16" rx="3.8" fill="#5B4EA8" />
-    <rect x="772" y="118" width="16" height="16" rx="3.8" fill="#5B4EA8" />
+    <rect x="772" y="118" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="772" y="138" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="772" y="158" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="772" y="178" width="16" height="16" rx="3.8" fill="#383066" />
@@ -361,7 +361,7 @@
     <rect x="1012" y="138" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="1012" y="158" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
     <rect x="1012" y="178" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
-    <rect x="1032" y="58" width="16" height="16" rx="3.8" fill="#8175DC" />
+    <rect x="1032" y="58" width="16" height="16" rx="3.8" fill="#5B4EA8" />
     <rect x="1032" y="78" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="1032" y="98" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="1032" y="118" width="16" height="16" rx="3.8" fill="#5B4EA8" />
@@ -395,6 +395,7 @@
     <rect x="1112" y="118" width="16" height="16" rx="3.8" fill="#383066" />
     <rect x="1112" y="138" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
     <rect x="1112" y="158" width="16" height="16" rx="3.8" fill="#B5AEFC" class="peak-cell" />
+    <rect x="1112" y="178" width="16" height="16" rx="3.8" fill="#1E1C2A" />
     <text x="72" y="223" class="mono" font-size="19" fill="#9492A6">Dec</text>
     <text x="172" y="223" class="mono" font-size="19" fill="#9492A6">Feb</text>
     <text x="252" y="223" class="mono" font-size="19" fill="#9492A6">Mar</text>
